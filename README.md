@@ -47,15 +47,15 @@ This playbook includes the following roles:
 -   `core`: Core system configuration.
 -   `docker_host`: Configures a host for running Docker containers.
 -   `handbrake`: Sets up HandBrake for video transcoding.
--   `java`: Installs Java.
 -   `kea`: Configures Kea for DHCP services.
--   `mongo`: Installs and configures MongoDB.
+-   `materialized`: Set facts that the playbook is unable to lazy load.
 -   `nginx`: Configures NGINX as a web server or reverse proxy.
 -   `package`: Manages system packages.
 -   `plex`: Sets up a Plex media server.
 -   `proxmox`: Configures Proxmox VE.
 -   `proxmox_firewall`: Configures the Proxmox firewall.
 -   `ssh_server`: Configures an SSH server.
+-   `tailscale`: Configures a tailscale client.
 -   `unifi`: Manages UniFi network devices.
 -   `virtual_machine`: Manages virtual machines.
 -   `yubikey`: Configures YubiKey for authentication.
