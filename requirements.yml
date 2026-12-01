@@ -2,6 +2,6 @@ collections:
   - name: community.docker
     version: 5.4.1
   - name: community.general
-    version: 14.0.1
+    version: 14.1.0
   - name: community.proxmox
     version: 2.1.0
