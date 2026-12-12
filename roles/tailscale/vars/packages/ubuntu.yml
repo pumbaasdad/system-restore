@@ -8,4 +8,4 @@ tailscale_packages:
     components:
       - main
     packages:
-      tailscale: 1.104.7
+      tailscale: 1.106.5
